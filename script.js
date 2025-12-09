@@ -1,11 +1,5 @@
-//Vanilla JS
-
-//PLAY IN FULL PAGE VIEW!
-
-
 window.addEventListener("DOMContentLoaded", game);
 
-//General sprite load
 var sprite = new Image();
 var spriteExplosion = new Image();
 sprite.src = 'https://marclopezavila.github.io/planet-defense-game/img/sprite.png';
@@ -14,16 +8,13 @@ window.onload = function() {
     spriteExplosion.src = 'https://marclopezavila.github.io/planet-defense-game/img/explosion.png';
 };
 
-//Game
 function game() {
 
-    //Canvas
     var canvas = document.getElementById('canvas'),
         ctx    = canvas.getContext('2d'),
         cH     = ctx.canvas.height = window.innerHeight,
         cW     = ctx.canvas.width  = window.innerWidth ;
 
-    //Game
     var bullets    = [],
         asteroids  = [],
         explosions = [],
@@ -34,7 +25,6 @@ function game() {
         gameOver   = false,
         _planet    = {deg: 0};
 
-    //Player
     var player = {
         posX   : -35,
         posY   : -(100+82),
